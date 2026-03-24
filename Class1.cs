@@ -1,8 +1,29 @@
 ﻿using System;
+using System.Runtime.InteropServices;
 
-public class Class1
+public class Test
 {
-	public Class1()
+	private int Mid;
+	private int Final;
+
+	public int MyMid { get; } = 56;
+	public int MyFinal
 	{
-	}
+		get
+		{
+			return Final;
+		}
+		set
+		{
+			if (value>0&&value<=100)
+			{
+				Final = value;
+			}
+			else
+			{
+				Final = 0;
+			}
+		}
+    }
+	
 }

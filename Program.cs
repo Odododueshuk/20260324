@@ -4,7 +4,10 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            Test std=new Test();
+            std.MyFinal = 78;
+            Console.WriteLine(std.MyMid.ToString());
+            Console.WriteLine(std.MyFinal.ToString());
         }
     }
 }
